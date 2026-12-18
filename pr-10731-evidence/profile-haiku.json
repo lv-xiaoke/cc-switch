@@ -1,0 +1,30 @@
+{
+  "inferenceGatewayApiKey": "ccs-e8b8f7ad3feb483abf63ccb3d28968dd",
+  "inferenceGatewayAuthScheme": "bearer",
+  "inferenceGatewayBaseUrl": "http://127.0.0.1:25721/claude-desktop",
+  "inferenceProvider": "gateway",
+  "inferenceModels": [
+    {
+      "name": "claude-sonnet-5-5",
+      "labelOverride": "Claude Sonnet 5.5"
+    },
+    {
+      "name": "claude-opus-5-5",
+      "labelOverride": "Claude Opus 5.5"
+    },
+    {
+      "name": "claude-fable-5-2",
+      "labelOverride": "Claude Fable 5.2"
+    },
+    {
+      "name": "claude-haiku-5-5",
+      "labelOverride": "Codex Auto Review"
+    }
+  ],
+  "modelDiscoveryEnabled": true,
+  "coworkEgressAllowedHosts": [
+    "*"
+  ],
+  "disableDeploymentModeChooser": true,
+  "autoModeClassifierModel": "claude-haiku-5-5"
+}

@@ -1,0 +1,6 @@
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[2026-12-19][02:36:18][INFO][cc_switch_lib] 主页面加载完成，主窗口已显示
+[2026-12-19][02:36:47][INFO][cc_switch_lib::mode::controller] [MODE] claude-desktop route：路由模式路由 test-map → test-map，客户端配置已重写
+[2026-12-19][02:36:59][INFO][cc_switch_lib::mode::controller] [MODE] claude-desktop route：路由模式路由 test-map → test-map，客户端配置已重写
+[2026-12-19][02:37:06][INFO][cc_switch_lib::mode::controller] [MODE] claude-desktop route：路由模式路由 test-map → test-map，客户端配置已重写
+[2026-12-19][02:37:23][INFO][cc_switch_lib::mode::controller] [MODE] claude-desktop route：路由模式路由 test-map → test-map，客户端配置已重写
